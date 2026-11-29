@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+            <title>GeoMaster API Documentation</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png"/>
+    <link rel="icon" href="images/favicon.ico"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/base.css">
+            <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/template.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/themes/prism-okaidia.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-numbers/prism-line-numbers.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
+                <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
+        <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+        <script src="js/template.js"></script>
+        <script src="js/search.js"></script>
+        <script defer src="js/searchIndex.js"></script>
+    </head>
+<body id="top">
+    <header class="phpdocumentor-header phpdocumentor-section">
+    <h1 class="phpdocumentor-title"><a href="" class="phpdocumentor-title__link">GeoMaster API Documentation</a></h1>
+    <input class="phpdocumentor-header__menu-button" type="checkbox" id="menu-button" name="menu-button" />
+    <label class="phpdocumentor-header__menu-icon" for="menu-button">
+        <i class="fas fa-bars"></i>
+    </label>
+    <section data-search-form class="phpdocumentor-search">
+    <label>
+        <span class="visually-hidden">Search for</span>
+        <svg class="phpdocumentor-search__icon" width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="7.5" cy="7.5" r="6.5" stroke="currentColor" stroke-width="2"/>
+            <line x1="12.4892" y1="12.2727" x2="19.1559" y2="18.9393" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <input type="search" class="phpdocumentor-field phpdocumentor-search__field" placeholder="Loading .." disabled />
+    </label>
+</section>
+
+    <nav class="phpdocumentor-topnav">
+    <ul class="phpdocumentor-topnav__menu">
+        </ul>
+</nav>
+</header>
+
+    <main class="phpdocumentor">
+        <div class="phpdocumentor-section">
+            <input class="phpdocumentor-sidebar__menu-button" type="checkbox" id="sidebar-button" name="sidebar-button" />
+<label class="phpdocumentor-sidebar__menu-icon" for="sidebar-button">
+    Menu
+</label>
+<aside class="phpdocumentor-column -three phpdocumentor-sidebar">
+                    <section class="phpdocumentor-sidebar__category -namespaces">
+            <h2 class="phpdocumentor-sidebar__category-header">Namespaces</h2>
+                                    <h4 class="phpdocumentor-sidebar__root-namespace">
+    <a href="namespaces/geomaster.html" class="">GeoMaster</a>
+</h4>
+    <ul class="phpdocumentor-list">
+                    <li>
+                <a href="namespaces/geomaster-entity.html" class="">Entity</a>
+                
+            </li>
+                    <li>
+                <a href="namespaces/geomaster-postal.html" class="">Postal</a>
+                
+            </li>
+                    <li>
+                <a href="namespaces/geomaster-repository.html" class="">Repository</a>
+                
+            </li>
+            </ul>
+
+                        </section>
+                <section class="phpdocumentor-sidebar__category -packages">
+            <h2 class="phpdocumentor-sidebar__category-header">Packages</h2>
+                                    <h4 class="phpdocumentor-sidebar__root-namespace">
+    <a href="packages/GeoMaster.html" class="">GeoMaster</a>
+</h4>
+    <ul class="phpdocumentor-list">
+                    <li>
+                <a href="packages/GeoMaster-Entity.html" class="">Entity</a>
+                
+            </li>
+                    <li>
+                <a href="packages/GeoMaster-Postal.html" class="">Postal</a>
+                
+            </li>
+                    <li>
+                <a href="packages/GeoMaster-Repository.html" class="">Repository</a>
+                
+            </li>
+            </ul>
+
+                        </section>
+            
+    <section class="phpdocumentor-sidebar__category -reports">
+        <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
+                <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
+    </section>
+
+    <section class="phpdocumentor-sidebar__category -indices">
+        <h2 class="phpdocumentor-sidebar__category-header">Indices</h2>
+        <h3 class="phpdocumentor-sidebar__root-package"><a href="indices/files.html">Files</a></h3>
+    </section>
+</aside>
+
+            <div class="phpdocumentor-column -nine phpdocumentor-content">
+                                <section>
+                                        <ul class="phpdocumentor-breadcrumbs">
+            <li class="phpdocumentor-breadcrumb"><a href="namespaces/geomaster.html">GeoMaster</a></li>
+            <li class="phpdocumentor-breadcrumb"><a href="namespaces/geomaster-entity.html">Entity</a></li>
+    </ul>
+
+    <article class="phpdocumentor-element -class">
+        <h2 class="phpdocumentor-content__title">
+    PostalCode
+
+    
+            <div class="phpdocumentor-element__package">
+            in package
+            <ul class="phpdocumentor-breadcrumbs">
+                                    <li class="phpdocumentor-breadcrumb"><a href="packages/GeoMaster.html">GeoMaster</a></li>
+                                    <li class="phpdocumentor-breadcrumb"><a href="packages/GeoMaster-Entity.html">Entity</a></li>
+                            </ul>
+        </div>
+    
+    
+    </h2>
+
+<div class="phpdocumentor-label-line">
+
+
+</div>
+
+        <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">33</span>
+
+    </aside>
+
+            <p class="phpdocumentor-summary">Representa un código postal en el sistema GeoMaster.</p>
+
+
+    <section class="phpdocumentor-description"><p>Esta entidad contiene toda la información relacionada con un código postal,
+incluyendo el código en sí, la localidad asociada, ciudad, estado/provincia,
+y metadatos como fuentes de datos y fechas de creación/actualización.</p>
+<p>Los códigos postales son utilizados para geolocalización, direcciones,
+envíos postales y análisis demográfico.</p>
+</section>
+
+
+    <h5 class="phpdocumentor-tag-list__heading" id="tags">
+        Tags
+        <a href="classes/GeoMaster-Entity-PostalCode.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">author</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                                            <section class="phpdocumentor-description"><p>GeoMaster Team</p>
+</section>
+
+                                    </dd>
+                                <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">version</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">1.0.0</span>
+                                                                                                        
+                                    </dd>
+                        </dl>
+
+    
+    
+<h3 id="toc">
+    Table of Contents
+    <a href="classes/GeoMaster-Entity-PostalCode.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h3>
+
+
+
+
+
+
+
+
+
+<h4 id="toc-properties">
+    Properties
+    <a href="classes/GeoMaster-Entity-PostalCode.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_city">$city</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Ciudad asociada (si difiere de la localidad).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_country_code">$country_code</a>
+    <span>
+                        &nbsp;: string            </span>
+</dt>
+<dd>Código del país asociado al código postal.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_cp">$cp</a>
+    <span>
+                        &nbsp;: string            </span>
+</dt>
+<dd>Código postal propiamente dicho.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_created_at">$created_at</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Fecha de creación del registro en formato datetime SQL.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_id">$id</a>
+    <span>
+                        &nbsp;: int            </span>
+</dt>
+<dd>Identificador único del registro de código postal.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_is_active">$is_active</a>
+    <span>
+                        &nbsp;: bool            </span>
+</dt>
+<dd>Indica si el código postal está activo.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_locality">$locality</a>
+    <span>
+                        &nbsp;: string            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_neighborhood">$neighborhood</a>
+    <span>
+                        &nbsp;: string            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_normalized_locality">$normalized_locality</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Localidad normalizada para búsquedas.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_source">$source</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_source_ref">$source_ref</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_state">$state</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Estado, provincia o región.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at">$updated_at</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Fecha de última actualización.</dd>
+
+    </dl>
+
+
+
+
+        
+
+        
+    <section class="phpdocumentor-properties">
+        <h3 class="phpdocumentor-elements__header" id="properties">
+            Properties
+            <a href="classes/GeoMaster-Entity-PostalCode.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+
+        </h3>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_city">
+        $city
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_city" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">94</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Ciudad asociada (si difiere de la localidad).</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$city</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+        <section class="phpdocumentor-description"><p>En algunos casos, la ciudad administrativa puede ser diferente
+de la localidad principal. Este campo permite almacenar esa
+información adicional.</p>
+<p>Ejemplo: Un código postal puede tener localidad 'Getafe' pero
+ciudad 'Madrid' (provincia/comunidad).</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_country_code">
+        $country_code
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_country_code" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">59</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Código del país asociado al código postal.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$country_code</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>Puede almacenarse en formato ISO 3166 alfa-2 o alfa-3,
+según la política de datos adoptada por GeoMaster.</p>
+<p>Ejemplos:</p>
+<ul>
+<li>'PT'</li>
+<li>'ES'</li>
+<li>'ESP'</li>
+<li>'FRA'</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_cp">
+        $cp
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_cp" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">77</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Código postal propiamente dicho.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$cp</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>El código postal en formato nativo del país.
+Puede ser numérico, alfanumérico o mixto según el país.</p>
+<p>Ejemplos:</p>
+<ul>
+<li>'28001' (Madrid, España)</li>
+<li>'90210' (Beverly Hills, EE.UU.)</li>
+<li>'SW1A 1AA' (Londres, Reino Unido)</li>
+<li>'75001' (París, Francia)</li>
+<li>'M5V 2T6' (Toronto, Canadá)</li>
+<li>'100-0001' (Tokio, Japón)</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_created_at">
+        $created_at
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_created_at" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">148</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Fecha de creación del registro en formato datetime SQL.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$created_at</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+        <section class="phpdocumentor-description"><p>Ejemplo:</p>
+<ul>
+<li>'2026-04-01 00:53:26'</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_id">
+        $id
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_id" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">43</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Identificador único del registro de código postal.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">int</span>
+    <span class="phpdocumentor-signature__name">$id</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>Clave primaria autoincremental que identifica de forma única
+cada registro en la tabla de códigos postales.</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_is_active">
+        $is_active
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_is_active" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">138</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Indica si el código postal está activo.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">bool</span>
+    <span class="phpdocumentor-signature__name">$is_active</span>
+     = <span class="phpdocumentor-signature__default-value">true</span></code>
+
+        <section class="phpdocumentor-description"><p>Los códigos postales pueden ser desactivados si han sido
+discontinuados, fusionados o son incorrectos.
+Por defecto es true.</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_locality">
+        $locality
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_locality" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">0</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$locality</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>Localidad principal asociada al código postal</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_neighborhood">
+        $neighborhood
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_neighborhood" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">80</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$neighborhood</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_normalized_locality">
+        $normalized_locality
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_normalized_locality" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">127</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Localidad normalizada para búsquedas.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$normalized_locality</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+        <section class="phpdocumentor-description"><p>Versión normalizada (minúsculas, sin acentos, sin caracteres
+especiales) del nombre de la localidad para facilitar
+búsquedas y comparaciones insensibles a acentos.</p>
+<p>Ejemplo:</p>
+<ul>
+<li>locality: 'Barcelona' → normalized_locality: 'barcelona'</li>
+<li>locality: 'São Paulo' → normalized_locality: 'sao paulo'</li>
+<li>locality: 'München' → normalized_locality: 'munchen'</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_source">
+        $source
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_source" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">0</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$source</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>Fuente de los datos (ej: 'INE', 'USPS', 'LaPoste')</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_source_ref">
+        $source_ref
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_source_ref" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">0</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$source_ref</span>
+    </code>
+
+        <section class="phpdocumentor-description"><p>Referencia o identificador en la fuente original</p>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_state">
+        $state
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_state" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">111</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Estado, provincia o región.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$state</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+        <section class="phpdocumentor-description"><p>División administrativa de nivel superior a la localidad,
+como estado, provincia, departamento o región.</p>
+<p>Ejemplos:</p>
+<ul>
+<li>'Madrid' (provincia en España)</li>
+<li>'California' (estado en EE.UU.)</li>
+<li>'Île-de-France' (región en Francia)</li>
+<li>'Ontario' (provincia en Canadá)</li>
+<li>'Baviera' (estado en Alemania)</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_updated_at">
+        $updated_at
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">162</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Fecha de última actualización.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$updated_at</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+        <section class="phpdocumentor-description"><p>Marca de tiempo ISO 8601 cuando el registro fue modificado
+por última vez. Útil para sistemas de caché y sincronización
+en formato datetime SQL.</p>
+<p>Ejemplo:</p>
+<ul>
+<li>'2026-04-01 00:53:26'</li>
+</ul>
+</section>
+
+    
+    
+
+        
+        
+
+</article>
+            </section>
+
+        
+        
+    </article>
+                                </section>
+                <section class="phpdocumentor-on-this-page__sidebar">
+                                
+    <section class="phpdocumentor-on-this-page__content">
+        <strong class="phpdocumentor-on-this-page__title">On this page</strong>
+
+        <ul class="phpdocumentor-list -clean">
+            <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
+            <li>
+                <ul class="phpdocumentor-list -clean">
+                                                            <li><a href="classes/GeoMaster-Entity-PostalCode.html#toc-properties">Properties</a></li>
+                                                        </ul>
+            </li>
+            
+                            <li class="phpdocumentor-on-this-page-section__title">Properties</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_city">$city</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_country_code">$country_code</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_cp">$cp</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_created_at">$created_at</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_id">$id</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_is_active">$is_active</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_locality">$locality</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_neighborhood">$neighborhood</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_normalized_locality">$normalized_locality</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_source">$source</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_source_ref">$source_ref</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_state">$state</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at">$updated_at</a></li>
+                                            </ul>
+                </li>
+            
+                    </ul>
+    </section>
+
+                </section>
+                            </div>
+            <section data-search-results class="phpdocumentor-search-results phpdocumentor-search-results--hidden">
+    <section class="phpdocumentor-search-results__dialog">
+        <header class="phpdocumentor-search-results__header">
+            <h2 class="phpdocumentor-search-results__title">Search results</h2>
+            <button class="phpdocumentor-search-results__close"><i class="fas fa-times"></i></button>
+        </header>
+        <section class="phpdocumentor-search-results__body">
+            <ul class="phpdocumentor-search-results__entries"></ul>
+        </section>
+    </section>
+</section>
+        </div>
+        <a href="classes/GeoMaster-Entity-PostalCode.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
+
+    </main>
+
+    <script>
+        cssVars({});
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.min.js"></script>
+</body>
+</html>

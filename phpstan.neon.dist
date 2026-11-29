@@ -1,0 +1,11 @@
+parameters:
+    level: 10
+
+    paths:
+        - src
+        - api
+
+    bootstrapFiles:
+        - bootstrap.php
+
+    tmpDir: var/phpstan

@@ -1,0 +1,11 @@
+# Local dependencies and generated caches
+/vendor/
+/var/
+/.atl/
+/.phpdoc/
+
+# Private environment configuration
+.env
+.env.*
+!.env.example
+.private/

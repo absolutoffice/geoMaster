@@ -1,0 +1,29 @@
+/project-root
+│
+├── index.php
+├── composer.json
+│
+└── src
+    └── GeoMaster
+        ├── GeoMasterConnection.php
+        │
+        ├── Entity
+        │   ├── Country.php
+        │   ├── Language.php
+        │   ├── Currency.php
+        │   ├── Continent.php
+        │   ├── PostalCode.php
+        │   ├── Bank.php
+        │   ├── BankCode.php
+        │   ├── Timezone.php
+        │   └── Subdivision.php
+        │
+        └── Repository
+            ├── CountryRepository.php
+            ├── LanguageRepository.php
+            ├── CurrencyRepository.php
+            ├── ContinentRepository.php
+            ├── PostalCodeRepository.php
+            ├── BankRepository.php
+            ├── TimezoneRepository.php
+            └── SubdivisionRepository.php
