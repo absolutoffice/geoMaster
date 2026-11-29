@@ -1,8 +1,13 @@
 {
-    "name": "dc/geo-master",
-    "description": "Sistema PHP OOP para la gestión y consulta de datos geográficos (países, idiomas, monedas, códigos postales) basado en PDO y estructura repository.",
+    "name": "absolutoffice/geo-master",
+    "description": "Object-oriented PHP library for managing and querying geographic and postal data (countries, languages, currencies, major areas, subdivisions and postal codes) built on PDO with a repository structure.",
     "type": "project",
     "license": "MIT",
+    "homepage": "https://github.com/absolutoffice/geoMaster",
+    "support": {
+        "issues": "https://github.com/absolutoffice/geoMaster/issues",
+        "source": "https://github.com/absolutoffice/geoMaster"
+    },
     "autoload": {
         "psr-4": {
             "GeoMaster\\": "src/GeoMaster/"
@@ -10,10 +15,12 @@
     },
     "authors": [
         {
-            "name": "dc"
+            "name": "absolutoffice",
+            "email": "integraciones@absolutoffice.es"
         }
     ],
     "require": {
+        "php": ">=8.0",
         "vlucas/phpdotenv": "^5.6"
     },
     "require-dev": {

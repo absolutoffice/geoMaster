@@ -8,7 +8,7 @@ For more context on the project's goals, components and principles, see [GeoMast
 
 | Requirement | Detail |
 |-------------|--------|
-| PHP | 8.0 or higher (needed for the included examples and tests; the `composer.json` file neither declares nor enforces this version) |
+| PHP | 8.0 or higher, declared as `php: >=8.0` in `composer.json` and required by the included examples and tests |
 | PHP extensions | PDO and `pdo_mysql` |
 | Database | MariaDB (the schema is distributed as a MariaDB dump) |
 | Composer | To install dependencies and run the project scripts |
