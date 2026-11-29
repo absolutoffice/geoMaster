@@ -83,6 +83,7 @@ If the country has no postal rule defined, `search()` throws `RuntimeException`.
 |---------|--------------|
 | `composer test` | Runs the three regular tests (`tests/LargeAreaCatalogTest.php`, `tests/SubdivisionCatalogTest.php`, `tests/PostalCanonicalGeographyTest.php`). They use a PDO mock and only require `vendor/autoload.php`: they need neither a real database nor environment variables. |
 | `composer analyse` | Static analysis with PHPStan (`phpstan analyse -c phpstan.neon.dist --no-progress`). |
+| `composer docs` | Regenerates the reference under `docs/api/` with the committed `tools/phpDocumentor.phar`. That output is generated: review a change to it by re-running this command and comparing the result, not by reading the HTML by hand. |
 | `composer test:db` | `tests/CanonicalGeographyDatabaseTest.php`: read-only (`SELECT`) assertions against a real database. Requires the environment configured with valid credentials; not part of `composer test`. |
 
 ## Included dataset
