@@ -68,11 +68,19 @@
                 
             </li>
                     <li>
+                <a href="namespaces/geomaster-largearea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="namespaces/geomaster-postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="namespaces/geomaster-repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="namespaces/geomaster-subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -89,11 +97,19 @@
                 
             </li>
                     <li>
+                <a href="packages/GeoMaster-LargeArea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="packages/GeoMaster-Postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="packages/GeoMaster-Repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="packages/GeoMaster-Subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -175,6 +191,20 @@ city and state.</p>
 
 
 
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -constant -private">
+    <a class="" href="classes/GeoMaster-Repository-PostalCodeRepository.html#constant_POSTAL_CODE_SELECT">POSTAL_CODE_SELECT</a>
+    <span>
+        &nbsp;: mixed&nbsp;= &quot;\n SELECT\n p.*,\n s.subdivision_code AS subdi...                            </span>
+</dt>
+<dd>Base SELECT used for PostalCode entities.</dd>
+
+    </dl>
 
 
 <h4 id="toc-properties">
@@ -255,9 +285,17 @@ from the GeoMasterConnection singleton.</dd>
 <dd>Finds postal code records by country code and state.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctAreasByCpPrefix">findDistinctAreasByCpPrefix()</a>
+    <span>
+                                &nbsp;: array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;    </span>
+</dt>
+<dd>Finds distinct neighborhood/city/state combinations
+for a postal code prefix.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctLocationsByCpPrefix">findDistinctLocationsByCpPrefix()</a>
     <span>
-                                &nbsp;: array&lt;int, array{city: string|null, state: string|null}&gt;    </span>
+                                &nbsp;: array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;    </span>
 </dt>
 <dd>Finds distinct city/state combinations for a postal code prefix.</dd>
 
@@ -288,6 +326,13 @@ from the GeoMasterConnection singleton.</dd>
                                 &nbsp;: <a href="classes/GeoMaster-Entity-PostalCode.html"><abbr title="\GeoMaster\Entity\PostalCode">PostalCode</abbr></a>    </span>
 </dt>
 <dd>Maps a database row to a PostalCode entity.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableInt">nullableInt()</a>
+    <span>
+                                &nbsp;: int|null    </span>
+</dt>
+<dd>Reads an optional integer value from a database row.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
     <a class="" href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableString">nullableString()</a>
@@ -322,6 +367,47 @@ from the GeoMasterConnection singleton.</dd>
 
 
         
+    <section class="phpdocumentor-constants">
+        <h3 class="phpdocumentor-elements__header" id="constants">
+            Constants
+            <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+        </h3>
+                    <article class="phpdocumentor-element -constant -private ">
+    <h4 class="phpdocumentor-element__name" id="constant_POSTAL_CODE_SELECT">
+        POSTAL_CODE_SELECT
+        <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#constant_POSTAL_CODE_SELECT" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">37</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Base SELECT used for PostalCode entities.</p>
+
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">POSTAL_CODE_SELECT</span>
+    = <span class="phpdocumentor-signature__default-value">&quot;\n        SELECT\n            p.*,\n            s.subdivision_code AS subdivision_code,\n            s.name AS subdivision_name,\n            s.level_type AS subdivision_level_type,\n            ga.large_area_code AS large_area_code,\n            ga.name AS large_area_name,\n            ga.area_type AS large_area_type\n        FROM postal_codes AS p\n        LEFT JOIN subdivisiones AS s\n            ON s.id = p.subdivision_id\n        LEFT JOIN grandes_areas AS ga\n            ON ga.id = s.large_area_id\n    &quot;</span>
+</code>
+
+
+        <section class="phpdocumentor-description"><p>Postal records keep the original state text while the joined columns
+expose the canonical subdivision and its optional parent large area.</p>
+</section>
+
+    
+    
+
+        
+    </article>
+            </section>
 
         
     <section class="phpdocumentor-properties">
@@ -389,7 +475,7 @@ from the GeoMasterConnection singleton.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">35</span>
+    <span class="phpdocumentor-element-found-in__line">57</span>
 
     </aside>
 
@@ -425,7 +511,7 @@ from the GeoMasterConnection singleton.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">379</span>
+    <span class="phpdocumentor-element-found-in__line">413</span>
 
     </aside>
 
@@ -507,7 +593,7 @@ from the GeoMasterConnection singleton.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">82</span>
+    <span class="phpdocumentor-element-found-in__line">102</span>
 
     </aside>
 
@@ -583,7 +669,7 @@ ordered by postal code and neighborhood.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">128</span>
+    <span class="phpdocumentor-element-found-in__line">146</span>
 
     </aside>
 
@@ -668,7 +754,7 @@ and the exact postal code value, ordered by neighborhood.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">258</span>
+    <span class="phpdocumentor-element-found-in__line">296</span>
 
     </aside>
 
@@ -771,7 +857,7 @@ a given country. That decision belongs to the service layer.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">48</span>
+    <span class="phpdocumentor-element-found-in__line">70</span>
 
     </aside>
 
@@ -827,7 +913,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">333</span>
+    <span class="phpdocumentor-element-found-in__line">369</span>
 
     </aside>
 
@@ -909,7 +995,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">425</span>
+    <span class="phpdocumentor-element-found-in__line">457</span>
 
     </aside>
 
@@ -983,6 +1069,92 @@ or null if no record is found.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_findDistinctAreasByCpPrefix">
+        findDistinctAreasByCpPrefix()
+        <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctAreasByCpPrefix" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">906</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Finds distinct neighborhood/city/state combinations
+for a postal code prefix.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">findDistinctAreasByCpPrefix</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cpPrefix</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$countryCode</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>ISO 3166-1 alpha-2 country code.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$cpPrefix</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Postal code prefix.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$limit</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">100</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Maximum number of distinct areas.</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_findDistinctAreasByCpPrefix_tags">
+        Tags
+        <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctAreasByCpPrefix_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\RuntimeException">RuntimeException</abbr></span>
+                                                                                        <section class="phpdocumentor-description"><p>If a database error occurs.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_findDistinctLocationsByCpPrefix">
         findDistinctLocationsByCpPrefix()
         <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctLocationsByCpPrefix" class="headerlink"><i class="fas fa-link"></i></a>
@@ -991,7 +1163,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">178</span>
+    <span class="phpdocumentor-element-found-in__line">200</span>
 
     </aside>
 
@@ -999,7 +1171,7 @@ or null if no record is found.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">findDistinctLocationsByCpPrefix</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cpPrefix</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null}&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">findDistinctLocationsByCpPrefix</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cpPrefix</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -1058,7 +1230,7 @@ or null if no record is found.</p>
     
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null}&gt;</span>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span>
             </section>
 
 </article>
@@ -1076,7 +1248,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">760</span>
+    <span class="phpdocumentor-element-found-in__line">854</span>
 
     </aside>
 
@@ -1147,7 +1319,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">508</span>
+    <span class="phpdocumentor-element-found-in__line">538</span>
 
     </aside>
 
@@ -1214,7 +1386,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">470</span>
+    <span class="phpdocumentor-element-found-in__line">500</span>
 
     </aside>
 
@@ -1281,7 +1453,7 @@ or null if no record is found.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">697</span>
+    <span class="phpdocumentor-element-found-in__line">756</span>
 
     </aside>
 
@@ -1344,6 +1516,66 @@ PostalCode entity after validating the expected scalar types.</p>
             -private
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_nullableInt">
+        nullableInt()
+        <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableInt" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">672</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Reads an optional integer value from a database row.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">nullableInt</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$row</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$key</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$row</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string, mixed&gt;</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Database row.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$key</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Column name.</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">int|null</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_nullableString">
         nullableString()
         <a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableString" class="headerlink"><i class="fas fa-link"></i></a>
@@ -1352,7 +1584,7 @@ PostalCode entity after validating the expected scalar types.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">578</span>
+    <span class="phpdocumentor-element-found-in__line">608</span>
 
     </aside>
 
@@ -1428,7 +1660,7 @@ PostalCode entity after validating the expected scalar types.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">648</span>
+    <span class="phpdocumentor-element-found-in__line">707</span>
 
     </aside>
 
@@ -1508,7 +1740,7 @@ be interpreted as a boolean.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">608</span>
+    <span class="phpdocumentor-element-found-in__line">638</span>
 
     </aside>
 
@@ -1587,7 +1819,7 @@ be interpreted as an integer.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Repository/PostalCodeRepository.php"><a href="files/src-geomaster-repository-postalcoderepository.html"><abbr title="src/GeoMaster/Repository/PostalCodeRepository.php">PostalCodeRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">549</span>
+    <span class="phpdocumentor-element-found-in__line">579</span>
 
     </aside>
 
@@ -1663,10 +1895,17 @@ be interpreted as an integer.</p>
             <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#toc-constants">Constants</a></li>
                                                             <li><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#toc-properties">Properties</a></li>
                                                             <li><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#toc-methods">Methods</a></li>
                                     </ul>
             </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#constant_POSTAL_CODE_SELECT">POSTAL_CODE_SELECT</a></li>
+                                            </ul>
+                </li>
             
                             <li class="phpdocumentor-on-this-page-section__title">Properties</li>
                 <li>
@@ -1686,11 +1925,13 @@ be interpreted as an integer.</p>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findById">findById()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findByNeighborhood">findByNeighborhood()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findByState">findByState()</a></li>
+                                            <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctAreasByCpPrefix">findDistinctAreasByCpPrefix()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctLocationsByCpPrefix">findDistinctLocationsByCpPrefix()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_hasCountryData">hasCountryData()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_fetchAllAssoc">fetchAllAssoc()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_fetchAssoc">fetchAssoc()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_map">map()</a></li>
+                                            <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableInt">nullableInt()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableString">nullableString()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_requireBool">requireBool()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Repository-PostalCodeRepository.html#method_requireInt">requireInt()</a></li>

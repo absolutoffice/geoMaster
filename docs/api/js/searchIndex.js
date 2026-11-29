@@ -206,6 +206,31 @@ Search.appendIndex(
             "summary": "Direcci\u00F3n\u0020de\u0020escritura\u0020del\u0020texto.",
             "url": "classes/GeoMaster-Entity-Language.html#property_text_direction"
         },                {
+            "fqsen": "\\GeoMaster\\Entity\\LargeArea",
+            "name": "LargeArea",
+            "summary": "Public\u0020representation\u0020of\u0020a\u0020GeoMaster\u0020large\u0020geographic\u0020area.",
+            "url": "classes/GeoMaster-Entity-LargeArea.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\LargeArea\u003A\u003A\u0024country_code",
+            "name": "country_code",
+            "summary": "ISO\u00203166\u002D1\u0020alpha\u002D2\u0020country\u0020code.",
+            "url": "classes/GeoMaster-Entity-LargeArea.html#property_country_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\LargeArea\u003A\u003A\u0024large_area_code",
+            "name": "large_area_code",
+            "summary": "Public\u0020large\u002Darea\u0020code.",
+            "url": "classes/GeoMaster-Entity-LargeArea.html#property_large_area_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\LargeArea\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "Public\u0020canonical\u0020large\u002Darea\u0020name.",
+            "url": "classes/GeoMaster-Entity-LargeArea.html#property_name"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\LargeArea\u003A\u003A\u0024area_type",
+            "name": "area_type",
+            "summary": "Large\u002Darea\u0020type\u0020defined\u0020by\u0020GeoMaster.",
+            "url": "classes/GeoMaster-Entity-LargeArea.html#property_area_type"
+        },                {
             "fqsen": "\\GeoMaster\\Entity\\PostalCode",
             "name": "PostalCode",
             "summary": "Representa\u0020un\u0020c\u00F3digo\u0020postal\u0020en\u0020el\u0020sistema\u0020GeoMaster.",
@@ -240,6 +265,41 @@ Search.appendIndex(
             "name": "state",
             "summary": "Estado,\u0020provincia\u0020o\u0020regi\u00F3n.",
             "url": "classes/GeoMaster-Entity-PostalCode.html#property_state"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024subdivision_id",
+            "name": "subdivision_id",
+            "summary": "Internal\u0020GeoMaster\u0020database\u0020identifier\u0020for\u0020the\u0020canonical\u0020subdivision.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_subdivision_id"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024subdivision_code",
+            "name": "subdivision_code",
+            "summary": "Public\u0020canonical\u0020subdivision\u0020code\u0020\u0028for\u0020example\u003A\u0020\u002728\u0027,\u0020\u002716\u0027,\u0020\u002701\u0027\u0029.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_subdivision_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024subdivision_name",
+            "name": "subdivision_name",
+            "summary": "Public\u0020canonical\u0020subdivision\u0020name.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_subdivision_name"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024subdivision_level_type",
+            "name": "subdivision_level_type",
+            "summary": "Canonical\u0020subdivision\u0020type\u0020\u0028for\u0020example\u003A\u0020Province,\u0020District,\u0020Parish\u0029.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_subdivision_level_type"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024large_area_code",
+            "name": "large_area_code",
+            "summary": "Public\u0020code\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020the\u0020country\u0020uses\u0020one.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_large_area_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024large_area_name",
+            "name": "large_area_name",
+            "summary": "Public\u0020name\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020available.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_large_area_name"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024large_area_type",
+            "name": "large_area_type",
+            "summary": "Type\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020available.",
+            "url": "classes/GeoMaster-Entity-PostalCode.html#property_large_area_type"
         },                {
             "fqsen": "\\GeoMaster\\Entity\\PostalCode\u003A\u003A\u0024normalized_locality",
             "name": "normalized_locality",
@@ -311,6 +371,46 @@ Search.appendIndex(
             "summary": "Source\u0020used\u0020to\u0020verify\u0020or\u0020derive\u0020the\u0020postal\u0020rule.",
             "url": "classes/GeoMaster-Entity-PostalCodeRule.html#property_source_url"
         },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision",
+            "name": "Subdivision",
+            "summary": "Public\u0020representation\u0020of\u0020an\u0020administrative\u0020subdivision\u0020in\u0020GeoMaster.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024country_code",
+            "name": "country_code",
+            "summary": "ISO\u00203166\u002D1\u0020alpha\u002D2\u0020country\u0020code.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_country_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024subdivision_code",
+            "name": "subdivision_code",
+            "summary": "Public\u0020subdivision\u0020code.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_subdivision_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024subdivision_name",
+            "name": "subdivision_name",
+            "summary": "Public\u0020canonical\u0020subdivision\u0020name.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_subdivision_name"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024subdivision_level_type",
+            "name": "subdivision_level_type",
+            "summary": "Administrative\u0020subdivision\u0020type\u0020\u0028for\u0020example\u0020Province\u0020or\u0020District\u0029.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_subdivision_level_type"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024large_area_code",
+            "name": "large_area_code",
+            "summary": "Public\u0020code\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020one\u0020exists.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_large_area_code"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024large_area_name",
+            "name": "large_area_name",
+            "summary": "Public\u0020name\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020one\u0020exists.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_large_area_name"
+        },                {
+            "fqsen": "\\GeoMaster\\Entity\\Subdivision\u003A\u003A\u0024large_area_type",
+            "name": "large_area_type",
+            "summary": "Type\u0020of\u0020the\u0020parent\u0020large\u0020area,\u0020when\u0020one\u0020exists.",
+            "url": "classes/GeoMaster-Entity-Subdivision.html#property_large_area_type"
+        },                {
             "fqsen": "\\GeoMaster\\GeoMasterConnection",
             "name": "GeoMasterConnection",
             "summary": "Gestor\u0020de\u0020conexi\u00F3n\u0020singleton\u0020para\u0020la\u0020base\u0020de\u0020datos\u0020GeoMaster.",
@@ -341,6 +441,31 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/GeoMaster-GeoMasterConnection.html#property_connection"
         },                {
+            "fqsen": "\\GeoMaster\\LargeArea\\LargeAreaService",
+            "name": "LargeAreaService",
+            "summary": "Public\u0020GeoMaster\u0020service\u0020for\u0020large\u002Darea\u0020catalog\u0020queries.",
+            "url": "classes/GeoMaster-LargeArea-LargeAreaService.html"
+        },                {
+            "fqsen": "\\GeoMaster\\LargeArea\\LargeAreaService\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/GeoMaster-LargeArea-LargeAreaService.html#method___construct"
+        },                {
+            "fqsen": "\\GeoMaster\\LargeArea\\LargeAreaService\u003A\u003AgetByCountry\u0028\u0029",
+            "name": "getByCountry",
+            "summary": "Returns\u0020the\u0020active\u0020large\u002Darea\u0020catalog\u0020for\u0020a\u0020country.",
+            "url": "classes/GeoMaster-LargeArea-LargeAreaService.html#method_getByCountry"
+        },                {
+            "fqsen": "\\GeoMaster\\LargeArea\\LargeAreaService\u003A\u003Afind\u0028\u0029",
+            "name": "find",
+            "summary": "Resolves\u0020one\u0020active\u0020large\u0020area\u0020by\u0020country\u0020and\u0020public\u0020code.",
+            "url": "classes/GeoMaster-LargeArea-LargeAreaService.html#method_find"
+        },                {
+            "fqsen": "\\GeoMaster\\LargeArea\\LargeAreaService\u003A\u003A\u0024largeAreaRepository",
+            "name": "largeAreaRepository",
+            "summary": "",
+            "url": "classes/GeoMaster-LargeArea-LargeAreaService.html#property_largeAreaRepository"
+        },                {
             "fqsen": "\\GeoMaster\\Postal\\PostalCodeService",
             "name": "PostalCodeService",
             "summary": "Provides\u0020postal\u0020code\u0020search\u0020operations\u0020using\u0020country\u002Dspecific\u0020rules.",
@@ -360,6 +485,11 @@ Search.appendIndex(
             "name": "searchLocations",
             "summary": "Searches\u0020distinct\u0020city\/state\u0020combinations\u0020using\u0020the\u0020postal\nrules\u0020defined\u0020for\u0020the\u0020requested\u0020country.",
             "url": "classes/GeoMaster-Postal-PostalCodeService.html#method_searchLocations"
+        },                {
+            "fqsen": "\\GeoMaster\\Postal\\PostalCodeService\u003A\u003AsearchAreas\u0028\u0029",
+            "name": "searchAreas",
+            "summary": "Searches\u0020distinct\u0020neighborhood\/city\/state\u0020combinations\u0020using\nthe\u0020postal\u0020rules\u0020defined\u0020for\u0020the\u0020requested\u0020country.",
+            "url": "classes/GeoMaster-Postal-PostalCodeService.html#method_searchAreas"
         },                {
             "fqsen": "\\GeoMaster\\Postal\\PostalCodeService\u003A\u003AgetSearchStatus\u0028\u0029",
             "name": "getSearchStatus",
@@ -711,6 +841,56 @@ Search.appendIndex(
             "summary": "Conexi\u00F3n\u0020PDO\u0020a\u0020la\u0020base\u0020de\u0020datos.",
             "url": "classes/GeoMaster-Repository-LanguageRepository.html#property_conn"
         },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository",
+            "name": "LargeAreaRepository",
+            "summary": "Repository\u0020for\u0020GeoMaster\u0020large\u0020geographic\u0020areas.",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method___construct"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003AfindByCountry\u0028\u0029",
+            "name": "findByCountry",
+            "summary": "Returns\u0020all\u0020active\u0020large\u0020areas\u0020for\u0020a\u0020country.",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_findByCountry"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003Afind\u0028\u0029",
+            "name": "find",
+            "summary": "Finds\u0020one\u0020active\u0020large\u0020area\u0020by\u0020its\u0020public\u0020identity.",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_find"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003AfetchAssoc\u0028\u0029",
+            "name": "fetchAssoc",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_fetchAssoc"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003AfetchAllAssoc\u0028\u0029",
+            "name": "fetchAllAssoc",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_fetchAllAssoc"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003ArequireString\u0028\u0029",
+            "name": "requireString",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_requireString"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003Amap\u0028\u0029",
+            "name": "map",
+            "summary": "Maps\u0020the\u0020public\u0020large\u002Darea\u0020projection\u0020to\u0020an\u0020entity.",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#method_map"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003ALARGE_AREA_SELECT",
+            "name": "LARGE_AREA_SELECT",
+            "summary": "Base\u0020SELECT\u0020for\u0020the\u0020public\u0020large\u002Darea\u0020projection.",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#constant_LARGE_AREA_SELECT"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\LargeAreaRepository\u003A\u003A\u0024conn",
+            "name": "conn",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-LargeAreaRepository.html#property_conn"
+        },                {
             "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository",
             "name": "PostalCodeRepository",
             "summary": "Repository\u0020for\u0020postal\u0020code\u0020queries.",
@@ -786,6 +966,11 @@ Search.appendIndex(
             "summary": "Reads\u0020a\u0020required\u0020integer\u0020value\u0020from\u0020a\u0020database\u0020row.",
             "url": "classes/GeoMaster-Repository-PostalCodeRepository.html#method_requireInt"
         },                {
+            "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository\u003A\u003AnullableInt\u0028\u0029",
+            "name": "nullableInt",
+            "summary": "Reads\u0020an\u0020optional\u0020integer\u0020value\u0020from\u0020a\u0020database\u0020row.",
+            "url": "classes/GeoMaster-Repository-PostalCodeRepository.html#method_nullableInt"
+        },                {
             "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository\u003A\u003ArequireBool\u0028\u0029",
             "name": "requireBool",
             "summary": "Reads\u0020a\u0020required\u0020boolean\u0020value\u0020from\u0020a\u0020database\u0020row.",
@@ -800,6 +985,16 @@ Search.appendIndex(
             "name": "hasCountryData",
             "summary": "Checks\u0020whether\u0020postal\u0020code\u0020data\u0020exists\u0020for\u0020a\u0020country.",
             "url": "classes/GeoMaster-Repository-PostalCodeRepository.html#method_hasCountryData"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository\u003A\u003AfindDistinctAreasByCpPrefix\u0028\u0029",
+            "name": "findDistinctAreasByCpPrefix",
+            "summary": "Finds\u0020distinct\u0020neighborhood\/city\/state\u0020combinations\nfor\u0020a\u0020postal\u0020code\u0020prefix.",
+            "url": "classes/GeoMaster-Repository-PostalCodeRepository.html#method_findDistinctAreasByCpPrefix"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository\u003A\u003APOSTAL_CODE_SELECT",
+            "name": "POSTAL_CODE_SELECT",
+            "summary": "Base\u0020SELECT\u0020used\u0020for\u0020PostalCode\u0020entities.",
+            "url": "classes/GeoMaster-Repository-PostalCodeRepository.html#constant_POSTAL_CODE_SELECT"
         },                {
             "fqsen": "\\GeoMaster\\Repository\\PostalCodeRepository\u003A\u003A\u0024conn",
             "name": "conn",
@@ -851,6 +1046,86 @@ Search.appendIndex(
             "summary": "PDO\u0020database\u0020connection.",
             "url": "classes/GeoMaster-Repository-PostalCodeRuleRepository.html#property_conn"
         },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository",
+            "name": "SubdivisionRepository",
+            "summary": "Repository\u0020for\u0020GeoMaster\u0020administrative\u0020subdivisions.",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method___construct"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003AfindByCountry\u0028\u0029",
+            "name": "findByCountry",
+            "summary": "Returns\u0020all\u0020active\u0020subdivisions\u0020for\u0020a\u0020country.",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_findByCountry"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003Afind\u0028\u0029",
+            "name": "find",
+            "summary": "Finds\u0020one\u0020active\u0020subdivision\u0020by\u0020its\u0020public\u0020identity.",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_find"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003AfetchAssoc\u0028\u0029",
+            "name": "fetchAssoc",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_fetchAssoc"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003AfetchAllAssoc\u0028\u0029",
+            "name": "fetchAllAssoc",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_fetchAllAssoc"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003ArequireString\u0028\u0029",
+            "name": "requireString",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_requireString"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003AnullableString\u0028\u0029",
+            "name": "nullableString",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_nullableString"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003Amap\u0028\u0029",
+            "name": "map",
+            "summary": "Maps\u0020the\u0020public\u0020subdivision\u0020projection\u0020to\u0020an\u0020entity.",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#method_map"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003ASUBDIVISION_SELECT",
+            "name": "SUBDIVISION_SELECT",
+            "summary": "Base\u0020SELECT\u0020for\u0020the\u0020public\u0020subdivision\u0020projection.",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#constant_SUBDIVISION_SELECT"
+        },                {
+            "fqsen": "\\GeoMaster\\Repository\\SubdivisionRepository\u003A\u003A\u0024conn",
+            "name": "conn",
+            "summary": "",
+            "url": "classes/GeoMaster-Repository-SubdivisionRepository.html#property_conn"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision\\SubdivisionService",
+            "name": "SubdivisionService",
+            "summary": "Public\u0020GeoMaster\u0020service\u0020for\u0020administrative\u0020subdivision\u0020catalog\u0020queries.",
+            "url": "classes/GeoMaster-Subdivision-SubdivisionService.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision\\SubdivisionService\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/GeoMaster-Subdivision-SubdivisionService.html#method___construct"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision\\SubdivisionService\u003A\u003AgetByCountry\u0028\u0029",
+            "name": "getByCountry",
+            "summary": "Returns\u0020the\u0020active\u0020subdivision\u0020catalog\u0020for\u0020a\u0020country.",
+            "url": "classes/GeoMaster-Subdivision-SubdivisionService.html#method_getByCountry"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision\\SubdivisionService\u003A\u003Afind\u0028\u0029",
+            "name": "find",
+            "summary": "Resolves\u0020one\u0020active\u0020subdivision\u0020by\u0020country\u0020and\u0020subdivision\u0020code.",
+            "url": "classes/GeoMaster-Subdivision-SubdivisionService.html#method_find"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision\\SubdivisionService\u003A\u003A\u0024subdivisionRepository",
+            "name": "subdivisionRepository",
+            "summary": "",
+            "url": "classes/GeoMaster-Subdivision-SubdivisionService.html#property_subdivisionRepository"
+        },                {
             "fqsen": "\\",
             "name": "\\",
             "summary": "",
@@ -866,6 +1141,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/geomaster.html"
         },                {
+            "fqsen": "\\GeoMaster\\LargeArea",
+            "name": "LargeArea",
+            "summary": "",
+            "url": "namespaces/geomaster-largearea.html"
+        },                {
             "fqsen": "\\GeoMaster\\Postal",
             "name": "Postal",
             "summary": "",
@@ -875,5 +1155,10 @@ Search.appendIndex(
             "name": "Repository",
             "summary": "",
             "url": "namespaces/geomaster-repository.html"
+        },                {
+            "fqsen": "\\GeoMaster\\Subdivision",
+            "name": "Subdivision",
+            "summary": "",
+            "url": "namespaces/geomaster-subdivision.html"
         }            ]
 );

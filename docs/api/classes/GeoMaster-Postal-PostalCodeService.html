@@ -68,11 +68,19 @@
                 
             </li>
                     <li>
+                <a href="namespaces/geomaster-largearea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="namespaces/geomaster-postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="namespaces/geomaster-repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="namespaces/geomaster-subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -89,11 +97,19 @@
                 
             </li>
                     <li>
+                <a href="packages/GeoMaster-LargeArea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="packages/GeoMaster-Postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="packages/GeoMaster-Repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="packages/GeoMaster-Subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -233,9 +249,17 @@ repositories.</p>
 for the requested country.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchAreas">searchAreas()</a>
+    <span>
+                                &nbsp;: array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;    </span>
+</dt>
+<dd>Searches distinct neighborhood/city/state combinations using
+the postal rules defined for the requested country.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchLocations">searchLocations()</a>
     <span>
-                                &nbsp;: array&lt;int, array{city: string|null, state: string|null}&gt;    </span>
+                                &nbsp;: array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;    </span>
 </dt>
 <dd>Searches distinct city/state combinations using the postal
 rules defined for the requested country.</dd>
@@ -398,7 +422,7 @@ rules defined for the requested country.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">484</span>
+    <span class="phpdocumentor-element-found-in__line">642</span>
 
     </aside>
 
@@ -474,7 +498,7 @@ rules defined for the requested country.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">293</span>
+    <span class="phpdocumentor-element-found-in__line">451</span>
 
     </aside>
 
@@ -667,6 +691,98 @@ or a stored regular expression is invalid.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_searchAreas">
+        searchAreas()
+        <a href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchAreas" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">310</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Searches distinct neighborhood/city/state combinations using
+the postal rules defined for the requested country.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">searchAreas</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$postalCode</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>This method is intended for address forms where neighborhood,
+city and state information may be required.</p>
+<p>For abbreviated searches, distinct combinations are retrieved
+directly from the database.</p>
+</section>
+
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$countryCode</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>ISO 3166-1 alpha-2 country code.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$postalCode</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Postal code provided by the caller.</p>
+</section>
+
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$limit</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">100</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                    <section class="phpdocumentor-description"><p>Maximum number of distinct areas.</p>
+</section>
+
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_searchAreas_tags">
+        Tags
+        <a href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchAreas_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">throws</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\RuntimeException">RuntimeException</abbr></span>
+                                                                                        <section class="phpdocumentor-description"><p>If no postal rule exists for the country
+or a stored regular expression is invalid.</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{neighborhood: string, city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_searchLocations">
         searchLocations()
         <a href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchLocations" class="headerlink"><i class="fas fa-link"></i></a>
@@ -675,7 +791,7 @@ or a stored regular expression is invalid.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">162</span>
+    <span class="phpdocumentor-element-found-in__line">168</span>
 
     </aside>
 
@@ -684,7 +800,7 @@ rules defined for the requested country.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">searchLocations</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$postalCode</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null}&gt;</span></code>
+                    <span class="phpdocumentor-signature__name">searchLocations</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$countryCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$postalCode</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">100</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -749,7 +865,7 @@ or a stored regular expression is invalid.</p>
     
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null}&gt;</span>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{city: string|null, state: string|null, subdivision_code: string|null, subdivision_name: string|null, subdivision_level_type: string|null, large_area_code: string|null, large_area_name: string|null, large_area_type: string|null}&gt;</span>
             </section>
 
 </article>
@@ -767,7 +883,7 @@ or a stored regular expression is invalid.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">443</span>
+    <span class="phpdocumentor-element-found-in__line">601</span>
 
     </aside>
 
@@ -848,7 +964,7 @@ delimiters.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Postal/PostalCodeService.php"><a href="files/src-geomaster-postal-postalcodeservice.html"><abbr title="src/GeoMaster/Postal/PostalCodeService.php">PostalCodeService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">415</span>
+    <span class="phpdocumentor-element-found-in__line">573</span>
 
     </aside>
 
@@ -935,6 +1051,7 @@ Postal separators such as spaces or hyphens are preserved.</p>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_getSearchInfo">getSearchInfo()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_getSearchStatus">getSearchStatus()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_search">search()</a></li>
+                                            <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchAreas">searchAreas()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_searchLocations">searchLocations()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_matchesPattern">matchesPattern()</a></li>
                                             <li class=""><a href="classes/GeoMaster-Postal-PostalCodeService.html#method_normalizeInput">normalizeInput()</a></li>

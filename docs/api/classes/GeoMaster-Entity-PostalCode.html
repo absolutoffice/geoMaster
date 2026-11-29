@@ -68,11 +68,19 @@
                 
             </li>
                     <li>
+                <a href="namespaces/geomaster-largearea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="namespaces/geomaster-postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="namespaces/geomaster-repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="namespaces/geomaster-subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -89,11 +97,19 @@
                 
             </li>
                     <li>
+                <a href="packages/GeoMaster-LargeArea.html" class="">LargeArea</a>
+                
+            </li>
+                    <li>
                 <a href="packages/GeoMaster-Postal.html" class="">Postal</a>
                 
             </li>
                     <li>
                 <a href="packages/GeoMaster-Repository.html" class="">Repository</a>
+                
+            </li>
+                    <li>
+                <a href="packages/GeoMaster-Subdivision.html" class="">Subdivision</a>
                 
             </li>
             </ul>
@@ -247,6 +263,27 @@ envíos postales y análisis demográfico.</p>
 <dd>Indica si el código postal está activo.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_code">$large_area_code</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Public code of the parent large area, when the country uses one.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_name">$large_area_name</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Public name of the parent large area, when available.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_type">$large_area_type</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Type of the parent large area, when available.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
     <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_locality">$locality</a>
     <span>
                         &nbsp;: string            </span>
@@ -283,6 +320,34 @@ envíos postales y análisis demográfico.</p>
                         &nbsp;: string|null            </span>
 </dt>
 <dd>Estado, provincia o región.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_code">$subdivision_code</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Public canonical subdivision code (for example: &#039;28&#039;, &#039;16&#039;, &#039;01&#039;).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_id">$subdivision_id</a>
+    <span>
+                        &nbsp;: int|null            </span>
+</dt>
+<dd>Internal GeoMaster database identifier for the canonical subdivision.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_level_type">$subdivision_level_type</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Canonical subdivision type (for example: Province, District, Parish).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -public">
+    <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_name">$subdivision_name</a>
+    <span>
+                        &nbsp;: string|null            </span>
+</dt>
+<dd>Public canonical subdivision name.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -public">
     <a class="" href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at">$updated_at</a>
@@ -464,7 +529,7 @@ Puede ser numérico, alfanumérico o mixto según el país.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">148</span>
+    <span class="phpdocumentor-element-found-in__line">169</span>
 
     </aside>
 
@@ -548,7 +613,7 @@ cada registro en la tabla de códigos postales.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">138</span>
+    <span class="phpdocumentor-element-found-in__line">159</span>
 
     </aside>
 
@@ -566,6 +631,120 @@ discontinuados, fusionados o son incorrectos.
 Por defecto es true.</p>
 </section>
 
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_large_area_code">
+        $large_area_code
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_code" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">126</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Public code of the parent large area, when the country uses one.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$large_area_code</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_large_area_name">
+        $large_area_name
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_name" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">129</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Public name of the parent large area, when available.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$large_area_name</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_large_area_type">
+        $large_area_type
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_type" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">132</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Type of the parent large area, when available.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$large_area_type</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
     
     
 
@@ -666,7 +845,7 @@ Por defecto es true.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">127</span>
+    <span class="phpdocumentor-element-found-in__line">148</span>
 
     </aside>
 
@@ -831,6 +1010,158 @@ como estado, provincia, departamento o región.</p>
             -public
                                                                     "
 >
+    <h4 class="phpdocumentor-element__name" id="property_subdivision_code">
+        $subdivision_code
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_code" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">117</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Public canonical subdivision code (for example: &#039;28&#039;, &#039;16&#039;, &#039;01&#039;).</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$subdivision_code</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_subdivision_id">
+        $subdivision_id
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_id" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">114</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Internal GeoMaster database identifier for the canonical subdivision.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">int|null</span>
+    <span class="phpdocumentor-signature__name">$subdivision_id</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_subdivision_level_type">
+        $subdivision_level_type
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_level_type" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">123</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Canonical subdivision type (for example: Province, District, Parish).</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$subdivision_level_type</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_subdivision_name">
+        $subdivision_name
+        <a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_name" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">120</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Public canonical subdivision name.</p>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__type">string|null</span>
+    <span class="phpdocumentor-signature__name">$subdivision_name</span>
+     = <span class="phpdocumentor-signature__default-value">null</span></code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -public
+                                                                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_updated_at">
         $updated_at
         <a href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at" class="headerlink"><i class="fas fa-link"></i></a>
@@ -841,7 +1172,7 @@ como estado, provincia, departamento o región.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/GeoMaster/Entity/PostalCode.php"><a href="files/src-geomaster-entity-postalcode.html"><abbr title="src/GeoMaster/Entity/PostalCode.php">PostalCode.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">162</span>
+    <span class="phpdocumentor-element-found-in__line">183</span>
 
     </aside>
 
@@ -898,12 +1229,19 @@ en formato datetime SQL.</p>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_created_at">$created_at</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_id">$id</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_is_active">$is_active</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_code">$large_area_code</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_name">$large_area_name</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_large_area_type">$large_area_type</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_locality">$locality</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_neighborhood">$neighborhood</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_normalized_locality">$normalized_locality</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_source">$source</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_source_ref">$source_ref</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_state">$state</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_code">$subdivision_code</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_id">$subdivision_id</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_level_type">$subdivision_level_type</a></li>
+                                                    <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_subdivision_name">$subdivision_name</a></li>
                                                     <li class=""><a href="classes/GeoMaster-Entity-PostalCode.html#property_updated_at">$updated_at</a></li>
                                             </ul>
                 </li>
