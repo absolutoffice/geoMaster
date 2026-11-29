@@ -85,6 +85,12 @@ If the country has no postal rule defined, `search()` throws `RuntimeException`.
 | `composer analyse` | Static analysis with PHPStan (`phpstan analyse -c phpstan.neon.dist --no-progress`). |
 | `composer test:db` | `tests/CanonicalGeographyDatabaseTest.php`: read-only (`SELECT`) assertions against a real database. Requires the environment configured with valid credentials; not part of `composer test`. |
 
+## Included dataset
+
+`docs/db/geomaster.sql` is a MariaDB 10.11 dump of the reference schema and data. It contains the 16 tables `bancos`, `bancos_codigos`, `continentes`, `continentes_traducciones`, `country`, `country_idiomas`, `country_timezones`, `grandes_areas`, `idiomas`, `idiomas_idioma`, `monedas`, `monedas_idiomas`, `postal_code_rules`, `postal_codes`, `subdivisiones` and `timezones`.
+
+The dump holds data only: it does not create the database and carries no user or permission statements, so it is imported into the empty database you create in the installation steps. Coverage of postal codes and subdivisions is not exhaustive and matches this dump as published; no currency, freshness or per-country completeness is promised. Source traceability is described in [GeoMaster.md](GeoMaster.md).
+
 ## License
 
 Both the code and the included dataset are distributed under the same MIT license; see [LICENSE](LICENSE).
